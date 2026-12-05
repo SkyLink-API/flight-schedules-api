@@ -1,11 +1,11 @@
 # Flight Schedules API — Airport Departures & Arrivals
 
 [![RapidAPI](https://img.shields.io/badge/RapidAPI-SkyLink%20API-blue)](https://rapidapi.com/skylink-api-skylink-api-default/api/skylink-api)
-[![Free Tier](https://img.shields.io/badge/Free%20Tier-1%2C000%20req%2Fmo-green)](https://rapidapi.com/skylink-api-skylink-api-default/api/skylink-api)
+[![Free Trial](https://img.shields.io/badge/Free%20Trial-by%20application-green)](https://skylinkapi.com/apply/)
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-Node.js-yellow)](https://nodejs.org/)
 
-> Get departure and arrival schedules for any airport worldwide. Supports 5 days of historical data plus forward-looking schedules. Live data including gates, terminals, delays, and airline info. Free tier available.
+> Get departure and arrival schedules for any airport worldwide. Supports 5 days of historical data plus forward-looking schedules. Live data including gates, terminals, delays, and airline info. Free Trial by application.
 
 The **SkyLink Flight Schedules API** gives you access to airport-level departure and arrival boards for any ICAO airport code. Query today's schedule, look back at historical flights from the past 5 days, or retrieve upcoming departures and arrivals — all with live gate, terminal, and status data.
 
@@ -50,8 +50,8 @@ GET /v3/schedules/arrivals?icao=YSSY       # Sydney arrivals
 
 ## Quick Start
 
-### Get Your Free API Key
-Sign up at [RapidAPI — SkyLink API](https://rapidapi.com/skylink-api-skylink-api-default/api/skylink-api) — 1,000 free requests/month, no credit card required.
+### Get an API Key
+Subscribe to a paid plan on [RapidAPI — SkyLink API](https://rapidapi.com/skylink-api-skylink-api-default/api/skylink-api) or at [skylinkapi.com/pricing](https://skylinkapi.com/pricing/). A Free Trial (1,000 requests/month, personal non-commercial use) is available by application at [skylinkapi.com/apply](https://skylinkapi.com/apply/); it is not open signup.
 
 ### Python — Today's Departures from Heathrow
 
@@ -243,10 +243,10 @@ curl "https://skylink-api.p.rapidapi.com/v3/schedules/arrivals?icao=KLAX&date=25
 
 ## Part of SkyLink API — The All-In-One Aviation Data API
 
-All features are included in a single SkyLink API subscription. No juggling 5 different providers. One key, one schema, one bill.
+One key and one schema across the SkyLink endpoints. Some features, such as historical ADS-B and webhooks, are only on higher plans: see https://skylinkapi.com/pricing/.
 
 - **Website**: https://skylinkapi.com
 - **Full Docs**: https://skylinkapi.com/docs
 - **RapidAPI**: https://rapidapi.com/skylink-api-skylink-api-default/api/skylink-api
-- **Free Tier**: 1,000 requests/month — no credit card required
+- **Free Trial**: 1,000 requests/month, personal non-commercial use, by application at https://skylinkapi.com/apply/
 - **History**: 5 days historical + 1 day forward
